@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A.S. Clínica Odontológica · Propuesta Digital | MONITORA</title>
+<meta name="description" content="Propuesta de identidad de marca, sitio web y SEO local para A.S. Clínica Odontológica, por MONITORA.">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>tailwind.config={theme:{extend:{colors:{navy:'#012169',red:'#CA102E',mist:'#F5F8FC'},fontFamily:{serif:['DM Serif Display','Georgia','serif'],sans:['Inter','system-ui','sans-serif']}}}}</script>
+<style>
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;color:#0b1637;background:#fff}
+.rv{opacity:0;transform:translateY(26px);transition:all .8s cubic-bezier(.2,.7,.2,1)}.rv.on{opacity:1;transform:none}
+.hero{background:radial-gradient(60% 50% at 85% 10%,rgba(1,33,105,.08),transparent),radial-gradient(50% 40% at 10% 90%,rgba(202,16,46,.05),transparent),#fff}
+.logo-wrap{box-shadow:0 30px 80px -20px rgba(1,33,105,.35),0 0 0 1px rgba(1,33,105,.06);animation:fl 6s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-8px)}}
+.card{transition:transform .3s,box-shadow .3s,border-color .3s}.card:hover{transform:translateY(-4px);box-shadow:0 20px 40px -22px rgba(1,33,105,.4)}
+.chip{transition:all .25s}.chip.act{background:#012169;color:#fff;border-color:#012169}
+.dot{width:6px;height:6px;border-radius:50%;background:#CA102E;display:inline-block}
+.sel{border-color:#012169;background:#F5F8FC}.sel .ck{background:#012169;color:#fff;border-color:#012169}
+.pulse{animation:pl 2.2s infinite}@keyframes pl{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}100%{box-shadow:0 0 0 20px rgba(37,211,102,0)}}
+.star{display:inline-block;opacity:0;transform:scale(.3) rotate(-30deg);transition:all .5s}.on .star{opacity:1;transform:none}
+.bub{animation:pop .4s}@keyframes pop{from{opacity:0;transform:scale(.9) translateY(8px)}}
+</style>
+</head>
+<body class="antialiased overflow-x-hidden" data-pf="as_">
+<div id="bar" class="fixed top-0 left-0 h-[3px] bg-navy z-[60]" style="width:0"></div>
+
+<header id="nav" class="fixed top-0 inset-x-0 z-50 transition-all">
+ <div class="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between">
+  <a href="#inicio" class="font-serif text-xl text-navy flex items-center gap-2"><img data-img="cliente.jpg" alt="" class="h-8 w-auto max-w-[90px] object-contain">A.S. <span class="dot"></span> <span class="text-sm font-sans text-slate-500">× MONITORA</span></a>
+  <nav class="hidden lg:flex gap-7 text-sm font-medium text-slate-600">
+   <a href="#galeria" class="hover:text-navy">Galería</a><a href="#diagnostico" class="hover:text-navy">Diagnóstico</a><a href="#solucion" class="hover:text-navy">Solución</a><a href="#embudo" class="hover:text-navy">Embudo</a><a href="#ruta" class="hover:text-navy">Cronograma</a><a href="#inversion" class="hover:text-navy">Inversión</a>
+  </nav>
+  <a href="Propuesta_AS_Clinica_Odontologica_MONITORA.pdf" download class="bg-navy text-white text-sm font-semibold px-5 py-2 rounded-full hover:scale-105 transition">⬇ Descargar PDF</a>
+ </div>
+</header>
+
+<!-- HERO -->
+<section id="inicio" class="hero min-h-screen flex items-center justify-center text-center px-4 pt-24 pb-16">
+ <div class="max-w-4xl mx-auto">
+  <div class="logo-wrap bg-white rounded-3xl p-5 sm:p-8 inline-block mb-8">
+   <img src="logom.jpg" alt="Logo MONITORA" class="w-64 sm:w-96 max-w-full h-auto" onerror="this.outerHTML='<div class=&quot;font-serif text-5xl text-navy px-6 py-4&quot;>MONITORA</div>'">
+  </div>
+  <div data-rm class="flex items-center justify-center gap-4 mb-7"><span class="text-xs uppercase tracking-[.3em] text-slate-400">Propuesta para</span><img data-img="cliente.jpg" data-t="A.S. Clínica Odontológica" data-cls="font-serif text-2xl text-navy" alt="Logo A.S. Clínica Odontológica" class="h-14 sm:h-16 w-auto max-w-[220px] object-contain"></div>
+  <p class="uppercase tracking-[.3em] text-xs text-slate-500 mb-4"><span class="dot mr-2"></span>Propuesta de consultoría y desarrollo digital</p>
+  <h1 class="font-serif text-4xl sm:text-6xl leading-[1.1] text-navy">Que su calificación perfecta se convierta en <em class="not-italic border-b-4 border-red/80">citas de valoración</em></h1>
+  <p class="mt-6 text-lg text-slate-600 max-w-2xl mx-auto">Identidad de marca, sitio web institucional y medición para <b class="text-navy">A.S. Clínica Odontológica</b>. Proyecto llave en mano en 4 semanas.</p>
+  <div class="mt-8 inline-flex items-center gap-4 bg-white border border-slate-200 rounded-2xl px-6 py-3 shadow-sm" id="gm">
+   <p class="text-4xl font-extrabold text-navy"><span data-c="5" data-d="1">0</span></p>
+   <div class="text-left"><div class="text-amber-400 text-lg leading-none"><span class="star" style="transition-delay:.1s">★</span><span class="star" style="transition-delay:.2s">★</span><span class="star" style="transition-delay:.3s">★</span><span class="star" style="transition-delay:.4s">★</span><span class="star" style="transition-delay:.5s">★</span></div><p class="text-xs text-slate-500 mt-1"><b class="text-navy" data-c="28">0</b> reseñas verificadas en Google Maps</p></div>
+  </div>
+  <div class="mt-9 flex flex-wrap justify-center gap-3">
+   <a href="#inversion" class="bg-navy text-white px-7 py-3.5 rounded-full font-semibold shadow-lg hover:scale-105 transition">Armar mi plan</a>
+   <a href="Propuesta_AS_Clinica_Odontologica_MONITORA.pdf" download class="border-2 border-navy text-navy px-7 py-3 rounded-full font-semibold hover:bg-navy hover:text-white transition">⬇ Propuesta en PDF</a>
+  </div>
+ </div>
+</section>
+
+<!-- GALERIA -->
+<section id="galeria" class="py-24 px-4 bg-white">
+ <div class="max-w-6xl mx-auto">
+  <div class="text-center rv max-w-3xl mx-auto"><p class="text-red font-bold uppercase tracking-widest text-xs">Galería</p>
+   <h2 class="font-serif text-4xl sm:text-5xl text-navy mt-2">Conozca A.S. Clínica Odontológica</h2>
+   <p class="mt-3 text-slate-500 text-sm">Toque una imagen para verla en grande.</p></div>
+  <div id="gal" class="rv grid grid-cols-2 md:grid-cols-4 auto-rows-[150px] md:auto-rows-[200px] gap-3 mt-10">
+<button class="relative overflow-hidden rounded-2xl bg-gradient-to-br from-navy/10 to-mist group col-span-2 row-span-2"><span class="absolute inset-0 flex items-center justify-center text-navy/30 text-sm font-semibold">Foto 1</span><img data-img="1.jpg" alt="A.S. Clínica Odontológica foto 1" class="absolute inset-0 w-full h-full object-cover transition duration-700 group-hover:scale-110"><span class="absolute inset-0 bg-navy/0 group-hover:bg-navy/20 transition"></span></button>
+<button class="relative overflow-hidden rounded-2xl bg-gradient-to-br from-navy/10 to-mist group "><span class="absolute inset-0 flex items-center justify-center text-navy/30 text-sm font-semibold">Foto 2</span><img data-img="2.jpg" alt="A.S. Clínica Odontológica foto 2" class="absolute inset-0 w-full h-full object-cover transition duration-700 group-hover:scale-110"><span class="absolute inset-0 bg-navy/0 group-hover:bg-navy/20 transition"></span></button>
+<button class="relative overflow-hidden rounded-2xl bg-gradient-to-br from-navy/10 to-mist group "><span class="absolute inset-0 flex items-center justify-center text-navy/30 text-sm font-semibold">Foto 3</span><img data-img="3.jpg" alt="A.S. Clínica Odontológica foto 3" class="absolute inset-0 w-full h-full object-cover transition duration-700 group-hover:scale-110"><span class="absolute inset-0 bg-navy/0 group-hover:bg-navy/20 transition"></span></button>
+<button class="relative overflow-hidden rounded-2xl bg-gradient-to-br from-navy/10 to-mist group "><span class="absolute inset-0 flex items-center justify-center text-navy/30 text-sm font-semibold">Foto 4</span><img data-img="4.jpg" alt="A.S. Clínica Odontológica foto 4" class="absolute inset-0 w-full h-full object-cover transition duration-700 group-hover:scale-110"><span class="absolute inset-0 bg-navy/0 group-hover:bg-navy/20 transition"></span></button>
+<button class="relative overflow-hidden rounded-2xl bg-gradient-to-br from-navy/10 to-mist group "><span class="absolute inset-0 flex items-center justify-center text-navy/30 text-sm font-semibold">Foto 5</span><img data-img="5.jpg" alt="A.S. Clínica Odontológica foto 5" class="absolute inset-0 w-full h-full object-cover transition duration-700 group-hover:scale-110"><span class="absolute inset-0 bg-navy/0 group-hover:bg-navy/20 transition"></span></button>
+  </div>
+ </div>
+</section>
+
+<!-- DIAGNOSTICO -->
+<section id="diagnostico" class="py-24 px-4 bg-mist">
+ <div class="max-w-6xl mx-auto">
+  <div class="text-center rv max-w-3xl mx-auto">
+   <p class="text-red font-bold uppercase tracking-widest text-xs">Diagnóstico</p>
+   <h2 class="font-serif text-4xl sm:text-5xl text-navy mt-2">Un activo de alto valor, cuatro brechas críticas</h2>
+   <p class="mt-4 text-slate-600">Diseñamos la evidencia antes de construir la solución.</p>
+  </div>
+  <div class="grid md:grid-cols-2 gap-5 mt-12" id="gap"></div>
+ </div>
+</section>
+
+<!-- SOLUCION -->
+<section id="solucion" class="py-24 px-4 bg-white">
+ <div class="max-w-6xl mx-auto">
+  <div class="text-center rv max-w-3xl mx-auto">
+   <p class="text-red font-bold uppercase tracking-widest text-xs">Solución integral</p>
+   <h2 class="font-serif text-4xl sm:text-5xl text-navy mt-2">Seis componentes, una sola plataforma</h2>
+  </div>
+  <div class="grid lg:grid-cols-5 gap-8 mt-12 rv">
+   <div class="lg:col-span-2 space-y-2" id="comp"></div>
+   <div class="lg:col-span-3 rounded-3xl bg-navy text-white p-8 sm:p-10 flex flex-col justify-center min-h-[320px]" id="compBox"></div>
+  </div>
+ </div>
+</section>
+
+<!-- EMBUDO -->
+<section id="embudo" class="py-24 px-4 bg-mist">
+ <div class="max-w-6xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
+  <div class="rv">
+   <p class="text-red font-bold uppercase tracking-widest text-xs">Fuga de conversión</p>
+   <h2 class="font-serif text-4xl text-navy mt-2">De Google Maps a la cita, sin desvíos</h2>
+   <p class="mt-4 text-slate-600">Hoy el paciente con intención activa termina en Instagram. Con un sitio propio, el camino es directo y medible.</p>
+   <div class="flex gap-2 mt-6" id="fn">
+    <button class="chip act border border-navy rounded-full px-5 py-2 text-sm font-semibold" data-m="0">Hoy</button>
+    <button class="chip border border-navy rounded-full px-5 py-2 text-sm font-semibold" data-m="1">Con sitio propio</button>
+   </div>
+   <div class="bg-white rounded-2xl p-4 mt-5 shadow-sm"><canvas id="fc" height="230"></canvas></div>
+   <p class="text-[11px] text-slate-400 mt-2">Gráfico ilustrativo del concepto; no corresponde a datos medidos. La analítica del proyecto permitirá medirlo.</p>
+  </div>
+  <div class="rv flex flex-col items-center">
+   <p class="text-sm font-semibold text-navy mb-3">Pruébelo: elija una especialidad</p>
+   <div class="flex flex-wrap justify-center gap-2 mb-6" id="esp"></div>
+   <div class="w-72 rounded-[2.2rem] border-[10px] border-navy bg-[#ECE5DD] p-3 shadow-2xl">
+    <div class="bg-[#075E54] text-white text-xs rounded-lg px-3 py-2 mb-3">💬 A.S. Clínica Odontológica</div>
+    <div class="min-h-[170px] flex flex-col justify-end"><div id="bub" class="bub self-end bg-[#DCF8C6] rounded-xl rounded-tr-none px-3 py-2 text-sm max-w-[90%]"></div></div>
+    <a id="wa" target="_blank" rel="noopener" class="mt-3 block text-center bg-[#25D366] text-white font-semibold text-sm py-2.5 rounded-full pulse">Enviar por WhatsApp</a>
+   </div>
+   <p class="text-xs text-slate-500 mt-4 text-center max-w-xs">Botones persistentes con mensaje preconfigurado por especialidad. En esta demo el enlace abre el WhatsApp de MONITORA.</p>
+  </div>
+ </div>
+</section>
+
+<!-- RUTA -->
+<section id="ruta" class="py-24 px-4 bg-white">
+ <div class="max-w-4xl mx-auto">
+  <div class="text-center rv"><p class="text-red font-bold uppercase tracking-widest text-xs">Cronograma · 4 semanas</p>
+   <h2 class="font-serif text-4xl sm:text-5xl text-navy mt-2">Proyecto llave en mano</h2></div>
+  <div class="mt-12 rv">
+   <div class="grid grid-cols-4 gap-2" id="wk"></div>
+   <div class="h-1.5 bg-slate-100 rounded-full mt-4"><div id="wp" class="h-full bg-navy rounded-full transition-all duration-500" style="width:25%"></div></div>
+   <div id="wb" class="mt-6 bg-mist rounded-3xl p-8 border-l-4 border-red"></div>
+  </div>
+ </div>
+</section>
+
+<!-- INVERSION -->
+<section id="inversion" class="py-24 px-4 bg-mist">
+ <div class="max-w-6xl mx-auto">
+  <div class="text-center rv max-w-3xl mx-auto">
+   <p class="text-red font-bold uppercase tracking-widest text-xs">Inversión cerrada</p>
+   <h2 class="font-serif text-4xl sm:text-5xl text-navy mt-2">Arme su plan: elija los ítems que necesite</h2>
+   <p class="mt-3 text-slate-500 text-sm">COP, IVA incluido. Sin costos ocultos.</p>
+  </div>
+  <div class="grid lg:grid-cols-5 gap-8 mt-12">
+   <div class="lg:col-span-3 space-y-3 rv" id="its"></div>
+   <div class="lg:col-span-2 rv"><div class="lg:sticky lg:top-24 bg-white rounded-3xl p-7 shadow-xl border border-slate-100">
+    <p class="text-xs uppercase tracking-widest text-slate-500">Total de su plan</p>
+    <p class="font-serif text-5xl text-navy mt-1" id="tot">–</p>
+    <p class="text-xs text-slate-500 mt-1"><span id="cnt"></span> ítems seleccionados</p>
+    <div class="mt-4"><canvas id="dn" height="200"></canvas></div>
+    <div class="grid grid-cols-2 gap-3 mt-5 text-center text-sm">
+     <div class="rounded-xl bg-mist p-3"><p class="text-slate-500 text-xs">50 % a la aprobación</p><b class="text-navy" id="h1"></b></div>
+     <div class="rounded-xl bg-mist p-3"><p class="text-slate-500 text-xs">50 % contra entrega</p><b class="text-navy" id="h2"></b></div>
+    </div>
+    <div class="flex gap-2 mt-4"><button id="all" class="flex-1 border border-navy text-navy rounded-full py-2 text-sm font-semibold hover:bg-navy hover:text-white transition">Todo el proyecto</button><button id="none" class="flex-1 border border-slate-300 text-slate-500 rounded-full py-2 text-sm hover:border-navy transition">Limpiar</button></div>
+   </div></div>
+  </div>
+  <div class="grid md:grid-cols-3 gap-5 mt-14">
+   <div class="card rv bg-white rounded-2xl p-6 border border-slate-200"><h3 class="font-bold text-navy">📦 Entregables</h3><p class="text-sm text-slate-600 mt-2">Sitio operativo, accesos administrativos, archivos vectoriales (.AI, .EPS, .SVG, .PNG), Manual de Identidad en PDF y guía de métricas.</p></div>
+   <div class="card rv bg-white rounded-2xl p-6 border border-slate-200"><h3 class="font-bold text-navy">🔄 Renovaciones</h3><p class="text-sm text-slate-600 mt-2">Desde el mes 13: dominio y hosting, referencialmente entre $160.000 y $180.000 COP/año, según tarifas del proveedor.</p></div>
+   <div class="card rv bg-white rounded-2xl p-6 border border-slate-200"><h3 class="font-bold text-navy">📣 Pauta paga</h3><p class="text-sm text-slate-600 mt-2">Google Ads y Meta Ads no están incluidos; pueden cotizarse por separado tras el lanzamiento.</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto" class="py-24 px-4 bg-navy text-white">
+ <div class="max-w-4xl mx-auto text-center rv">
+  <div data-rm class="inline-block bg-white rounded-2xl px-6 py-3 mb-7"><img data-img="cliente.jpg" alt="Logo A.S. Clínica Odontológica" class="h-14 w-auto max-w-[220px] object-contain"></div>
+  <h2 class="font-serif text-4xl sm:text-5xl">¿Empezamos con la identidad de su clínica?</h2>
+  <p class="mt-4 text-white/75 text-lg">Escriba a Felipe Andrés Moreno Salcedo, Director General de MONITORA.</p>
+  <div class="mt-8 flex flex-wrap justify-center gap-4">
+   <a target="_blank" rel="noopener" href="https://wa.me/573147911387?text=Hola%20Felipe%2C%20quiero%20avanzar%20con%20la%20propuesta%20de%20A.S.%20Cl%C3%ADnica%20Odontol%C3%B3gica." class="bg-[#25D366] text-white font-bold px-8 py-4 rounded-full hover:scale-105 transition">💬 WhatsApp +57 314 791 1387</a>
+   <a href="Propuesta_AS_Clinica_Odontologica_MONITORA.pdf" download class="bg-white text-navy font-bold px-8 py-4 rounded-full hover:scale-105 transition">⬇ Descargar propuesta PDF</a>
+  </div>
+  <p class="mt-8 text-sm text-white/60">felipe.moreno@monitora.com.co · contactenos@monitora.com.co · Cl. 186 #07-69, Bogotá D.C.<br><a class="underline" href="https://www.monitora.com.co" target="_blank" rel="noopener">www.monitora.com.co</a></p>
+ </div>
+</section>
+<footer class="bg-[#001448] text-white/50 text-xs text-center py-5">© 2026 MONITORA · Arquitectos de datos para la toma de decisiones</footer>
+
+<div id="lb" class="fixed inset-0 z-[70] bg-black/85 hidden items-center justify-center p-4">
+ <button id="lbx" class="absolute top-4 right-5 text-white text-4xl leading-none">×</button>
+ <button id="lbp" class="absolute left-3 sm:left-8 text-white text-5xl">‹</button>
+ <img id="lbi" alt="" class="max-h-[88vh] max-w-full rounded-xl shadow-2xl">
+ <button id="lbn" class="absolute right-3 sm:right-8 text-white text-5xl">›</button>
+</div>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],cop=n=>'$'+n.toLocaleString('es-CO');
+addEventListener('scroll',()=>{const h=document.documentElement;$('#bar').style.width=scrollY/(h.scrollHeight-innerHeight)*100+'%';
+ $('#nav').className='fixed top-0 inset-x-0 z-50 transition-all '+(scrollY>60?'bg-white/90 backdrop-blur shadow':'')},{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('on');
+ e.target.querySelectorAll('[data-c]').forEach(c=>{if(c.d)return;c.d=1;const t=+c.dataset.c,dc=+c.dataset.d||0;let i=0;const s=setInterval(()=>{i+=t/30;if(i>=t){i=t;clearInterval(s)}c.textContent=i.toFixed(dc)},35)});io.unobserve(e.target)}),{threshold:.15});
+$$('.rv').forEach(e=>io.observe(e));io.observe($('#gm'));
+/* brechas */
+const gp=[['🔀','Fuga de conversión y fricción en el agendamiento','Google Maps envía el tráfico solo a Instagram: el paciente con intención de consulta llega a una red de entretenimiento y distracción, y se interrumpe su decisión médica.'],
+['📡','Dependencia de algoritmos externos','Especialidades, bioseguridad y respaldo clínico quedan sujetos al alcance orgánico de terceros, lo que limita captar pacientes que buscan tratamientos específicos en Google.'],
+['🏛️','Brecha de confianza institucional','En salud, el paciente compara rigor clínico, trayectoria y respaldo antes de agendar. Sin dominio propio se pierde autoridad frente a la competencia.'],
+['📊','Ausencia de medición y trazabilidad','Un enlace genérico a Instagram impide saber qué especialidades tienen más demanda, qué canales convierten mejor y cuál es el retorno real.']];
+$('#gap').innerHTML=gp.map((g,i)=>`<div class="card rv bg-white rounded-2xl p-7 border border-slate-200 relative overflow-hidden"><span class="absolute -right-2 -top-4 font-serif text-8xl text-navy/5">${i+1}</span><div class="text-3xl">${g[0]}</div><h3 class="font-bold text-navy mt-3">${g[1]}</h3><p class="text-sm text-slate-600 mt-2">${g[2]}</p></div>`).join('');
+$$('#gap .rv').forEach(e=>io.observe(e));
+/* componentes */
+const cp=[['Identidad de marca','🎨','Diseño o rediseño de logotipo (principal, secundario e isotipo), paleta enfocada en confianza clínica, tipografías, Brandbook y kit gráfico base (plantillas para Instagram, firma de correo y papelería digital).','Consolida una imagen médica coherente en el consultorio, redes y web.'],
+['Infraestructura y seguridad','🔒','Dominio institucional (.com.co o .com), hosting anual de alto rendimiento, certificado SSL (HTTPS), copias de seguridad y correo corporativo. Primer año.','Elimina alertas de seguridad y proyecta respaldo institucional inmediato.'],
+['Contenidos clínicos','🦷','Levantamiento en sitio y estructura de hasta 6 especialidades prioritarias (rehabilitación oral, ortodoncia, diseño de sonrisa, endodoncia, periodoncia, odontología general), protocolos y preguntas frecuentes.','Educa al paciente antes de la consulta y filtra prospectos con mayor intención.'],
+['Web y embudo de conversión','🌐','Sitio responsivo optimizado para móvil, vitrina dinámica con las 28 reseñas reales de Google Maps, perfiles del equipo médico y botones persistentes de WhatsApp por especialidad.','Reduce los pasos entre la búsqueda en Google y la cita de valoración.'],
+['Fotografía en clínica','📷','Sesión profesional de hasta 2 horas: retratos del equipo médico, consultorio y equipamiento, con edición y optimización web.','Sustituye imágenes genéricas por evidencia visual real.'],
+['SEO local y analítica','📈','Optimización para búsquedas odontológicas en el norte de Bogotá, vinculación con Google Business Profile, eventos de conversión (clics en WhatsApp y formularios) y tablero base de tráfico.','Permite saber con datos qué tratamientos buscan los pacientes.']];
+$('#comp').innerHTML=cp.map((c,i)=>`<button data-i="${i}" class="chip w-full text-left flex items-center gap-3 border border-slate-200 rounded-xl px-4 py-3 font-semibold text-sm hover:border-navy"><span class="text-lg">${c[1]}</span>${i+1}. ${c[0]}</button>`).join('');
+function sc(i){const c=cp[i];$$('#comp .chip').forEach((b,j)=>b.classList.toggle('act',j==i));$('#compBox').innerHTML=`<div class="bub"><p class="text-white/60 text-xs uppercase tracking-widest">Componente ${i+1}</p><h3 class="font-serif text-3xl mt-1">${c[0]}</h3><p class="mt-4 text-white/85">${c[2]}</p><div class="mt-6 border-t border-white/20 pt-4"><p class="text-xs uppercase tracking-widest text-white/60">Impacto estratégico</p><p class="mt-1">${c[3]}</p></div></div>`}
+$$('#comp .chip').forEach(b=>b.onclick=()=>sc(+b.dataset.i));sc(0);
+/* embudo */
+Chart.defaults.font.family='Inter';
+const fl=['Búsqueda en Google','Visita a Google Maps','Llega a un canal propio','Solicita valoración'],fd=[[100,72,28,8],[100,72,62,34]];
+const fc=new Chart($('#fc'),{type:'bar',data:{labels:fl,datasets:[{data:fd[0],backgroundColor:['#012169','#012169','#CA102E','#012169'],borderRadius:8}]},options:{indexAxis:'y',plugins:{legend:{display:false}},scales:{x:{max:100,ticks:{callback:v=>v+'%'}}},animation:{duration:700}}});
+$$('#fn .chip').forEach(b=>b.onclick=()=>{$$('#fn .chip').forEach(x=>x.classList.remove('act'));b.classList.add('act');const m=+b.dataset.m;fc.data.datasets[0].data=fd[m];fc.data.datasets[0].backgroundColor=m?'#012169':['#012169','#012169','#CA102E','#012169'];fc.update()});
+const es=['Rehabilitación oral','Ortodoncia','Diseño de sonrisa','Endodoncia','Periodoncia','Odontología general'];
+$('#esp').innerHTML=es.map(e=>`<button class="chip border border-navy rounded-full px-4 py-1.5 text-xs font-semibold">${e}</button>`).join('');
+function se(i){const t=`Hola, quisiera agendar una valoración de ${es[i].toLowerCase()}.`;$$('#esp .chip').forEach((b,j)=>b.classList.toggle('act',j==i));const b=$('#bub');b.style.animation='none';b.offsetWidth;b.style.animation='';b.textContent=t;$('#wa').href='https://wa.me/573147911387?text='+encodeURIComponent(t)}
+$$('#esp .chip').forEach((b,i)=>b.onclick=()=>se(i));se(0);
+/* semanas */
+const wk=[['Semana 1','Diagnóstico e identidad','Levantamiento de información en clínica, definición de arquitectura de marca y entrega de logotipo y manual básico.'],['Semana 2','Producción y contenidos','Sesión fotográfica en sede, redacción clínica de especialidades y configuración de dominio/hosting.'],['Semana 3','Desarrollo e integración','Construcción del sitio responsivo, integración de reseñas de Google y embudos de WhatsApp.'],['Semana 4','Medición y lanzamiento','Pruebas de velocidad móvil, analítica de conversiones, actualización en Google Maps y capacitación de entrega.']];
+$('#wk').innerHTML=wk.map((w,i)=>`<button class="chip border border-navy rounded-xl py-3 text-xs sm:text-sm font-semibold">${w[0]}</button>`).join('');
+function sw(i){$$('#wk .chip').forEach((b,j)=>b.classList.toggle('act',j<=i&&j==i));$('#wp').style.width=(i+1)*25+'%';const w=wk[i];$('#wb').innerHTML=`<h3 class="font-serif text-3xl text-navy">${w[1]}</h3><p class="mt-3 text-slate-600">${w[2]}</p>`}
+$$('#wk .chip').forEach((b,i)=>b.onclick=()=>sw(i));sw(0);
+/* inversión */
+const it=[['01','Diseño de marca e imagen corporativa','Logotipo, Brandbook y kit gráfico base',350000],['02','Infraestructura web, primer año','Dominio .com.co/.com, hosting, SSL y 10 correos corporativos',160000],['03','Arquitectura y contenidos clínicos','Hasta 6 especialidades y FAQs',280000],['04','Diseño y desarrollo web responsivo','Web institucional + reseñas + embudo WhatsApp',900000],['05','Producción fotográfica en clínica','Sesión de 2 horas en sede + retoque digital',250000],['06','SEO local, analítica y lanzamiento','Optimización Google Maps, analítica y capacitación',300000]];
+let on=it.map(()=>true);
+$('#its').innerHTML=it.map((x,i)=>`<div class="rv card sel bg-white rounded-2xl border-2 border-slate-200 p-5 flex items-center gap-4 cursor-pointer" data-i="${i}"><span class="ck w-7 h-7 rounded-md border-2 border-slate-300 flex items-center justify-center text-sm shrink-0">✓</span><div class="flex-1"><p class="text-xs text-red font-bold">ÍTEM ${x[0]}</p><h3 class="font-bold text-navy">${x[1]}</h3><p class="text-xs text-slate-500">${x[2]}</p></div><b class="text-navy">${cop(x[3])}</b></div>`).join('');
+$$('#its .rv').forEach(e=>io.observe(e));
+const dn=new Chart($('#dn'),{type:'doughnut',data:{labels:it.map(x=>x[1]),datasets:[{data:[],backgroundColor:['#012169','#2a4a9c','#5470b3','#8196c9','#aebbdc','#CA102E'],borderWidth:2}]},options:{cutout:'62%',plugins:{legend:{display:false}}}});
+function calc(){const t=it.reduce((s,x,i)=>s+(on[i]?x[3]:0),0);$$('#its .card').forEach((e,i)=>e.classList.toggle('sel',on[i]));
+ $('#tot').textContent=cop(t);$('#cnt').textContent=on.filter(Boolean).length+' de 6';$('#h1').textContent=cop(t/2);$('#h2').textContent=cop(t/2);
+ dn.data.datasets[0].data=it.map((x,i)=>on[i]?x[3]:0);dn.update()}
+$$('#its .card').forEach(e=>e.onclick=()=>{on[+e.dataset.i]=!on[+e.dataset.i];calc()});
+$('#all').onclick=()=>{on=on.map(()=>true);calc()};$('#none').onclick=()=>{on=on.map(()=>false);calc()};calc();
+/* imágenes: prueba prefijo propio y luego nombre genérico */
+const PF=document.body.dataset.pf||'';
+$$('img[data-img]').forEach(im=>{const n=im.dataset.img,t=[...new Set([PF+n,n])];let k=0;
+ im.onerror=()=>{k++;if(k<t.length)im.src=t[k];else if(im.dataset.t){const p=document.createElement('span');p.textContent=im.dataset.t;p.className=im.dataset.cls||'';im.replaceWith(p)}else(im.closest('[data-rm]')||im).remove()};
+ im.src=t[0]});
+let li=0;const lb=$('#lb'),lbi=$('#lbi'),gi=()=>$$('#gal button img');
+function lo(i){const L=gi();if(!L.length)return;li=(i+L.length)%L.length;lbi.src=L[li].src;lb.classList.remove('hidden');lb.classList.add('flex')}
+$$('#gal button').forEach(b=>b.onclick=()=>{const im=b.querySelector('img');if(im)lo(gi().indexOf(im))});
+$('#lbx').onclick=()=>{lb.classList.add('hidden');lb.classList.remove('flex')};
+$('#lbp').onclick=e=>{e.stopPropagation();lo(li-1)};$('#lbn').onclick=e=>{e.stopPropagation();lo(li+1)};
+lb.onclick=e=>{if(e.target!==lbi)$('#lbx').click()};
+addEventListener('keydown',e=>{if(lb.classList.contains('hidden'))return;if(e.key=='Escape')$('#lbx').click();if(e.key=='ArrowRight')lo(li+1);if(e.key=='ArrowLeft')lo(li-1)});
+</script>
+</body>
+</html>
